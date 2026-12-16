@@ -21,6 +21,6 @@ spec:
   # Cordon node before upgrading it
   cordon: true
   upgrade:
-    image: rancher/k3s-upgrade:v1.36.3-k3s1@sha256:50f09bc05b24c1911cd5cc6c9d8080c57123cfabcf5f48c1f1ed0e4e022efe25
+    image: rancher/k3s-upgrade:v1.37.4-k3s1@sha256:a7c80f64b48fe9286df409b908b9fda5e321781f50bf6d03c0b4b203efb2a1f0
   # renovate: datasource=github-releases depName=k3s-io/k3s
   version: v1.36.2+k3s1
